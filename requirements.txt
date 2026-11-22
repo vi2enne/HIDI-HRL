@@ -1,0 +1,12 @@
+# Tested versions (Python 3.10). mujoco-py 2.1 needs the MuJoCo 2.1.0 binaries
+# (https://github.com/deepmind/mujoco/releases/tag/2.1.0) unpacked to ~/.mujoco/mujoco210
+# or pointed to by MUJOCO_PY_MUJOCO_PATH.
+torch==2.1.2
+numpy==1.23.5
+gym==0.17.3
+mujoco-py==2.1.2.14
+Cython<3
+pandas==1.5.3
+matplotlib==3.7.5
+opencv-python-headless==4.8.1.78
+tensorboard==2.16.2
