@@ -3,6 +3,8 @@
 PyTorch implementation of *Hierarchical Reinforcement Learning with Uncertainty-Guided Diffusional Subgoals*
 by Vivienne Huiling Wang, Tinghuai Wang and Joni Pajarinen (ICML 2025, [arXiv:2505.21750](https://arxiv.org/abs/2505.21750)).
 
+**Project page:** <https://vi2enne.github.io/HIDI-page/>, with an explainer video and an interactive demo.
+
 > [!IMPORTANT]
 > **Disclaimer:** Please note that this codebase represents an **early/development version** of the code for *Hierarchical Reinforcement Learning with Uncertainty-Guided Diffusional Subgoals*. Unfortunately, the exact snapshot used for the final camera-ready results is no longer available due to refactoring. While this version implements the core methodology described in the paper, reproducing the exact metrics in the tables may require minor hyperparameter tuning.
 
